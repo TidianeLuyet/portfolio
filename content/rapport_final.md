@@ -189,7 +189,7 @@ Les données sources sont issues de portails de données ouvertes (swisstopo, SI
 
 Chaîne de pré-traitement (QGIS) : ovales bleus = données sources, rectangles jaunes = géotraitements, ovales verts = données transformées.
 
-```{figure} img/chaine_pretraitement.svg
+```{figure} img/chaine_pretraitement.png
 :name: annexe
 :width: 100%
 
