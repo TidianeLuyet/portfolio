@@ -172,7 +172,7 @@ Zone urbaine à risque (rouge) et incertaine (rose) selon la prédiction conform
 
 ## 2.4 Données et métadonnées
 
-Le projet complet est empaqueté dans une archive de moins de 2 Go : [télécharger Luyet_Tidiane_Projet.zip](À-COMPLÉTER-LIEN-DU-ZIP). Le code et le rapport sont publiés sur le site GitHub Pages du projet : [https://tidianeluyet.github.io/portfolio/](https://tidianeluyet.github.io/portfolio/).
+Le projet complet est empaqueté dans une archive de moins de 2 Go : [télécharger Luyet_Tidiane_Projet.zip](https://drive.google.com/drive/folders/1006vWRxR2lb_bXkvp6KRR0xS5d4OaF-X). Le code et le rapport sont publiés sur le site GitHub Pages du projet : [https://tidianeluyet.github.io/portfolio/](https://tidianeluyet.github.io/portfolio/).
 
 | Élément | Contenu |
 |---|---|
